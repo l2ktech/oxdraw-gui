@@ -1,5 +1,21 @@
 # Oxdraw GUI - Mermaid 可视化编辑器
 
+## Public Portfolio Summary
+
+This repository is a public AI-tooling support project for visual Mermaid editing. It shows a lightweight Tauri + Rust + vanilla JavaScript desktop wrapper around oxdraw, with file-oriented Mermaid editing, SVG export goals, and cross-platform packaging notes.
+
+For interviews, use it as a compact example of turning a diagram/AI-workflow need into a desktop utility: product scope definition, MVP prioritization, Tauri integration, and a practical roadmap from prototype to distributable tool.
+
+## Evidence Entry Points
+
+- [`index.html`](index.html) and [`src/main.js`](src/main.js): frontend shell and editor interaction logic.
+- [`src-tauri`](src-tauri): Tauri/Rust desktop integration layer.
+- [`FEATURES.md`](FEATURES.md): feature planning and product-scope notes.
+
+## Public Boundary
+
+This repository should remain a generic public tool demo. Do not publish private diagrams, customer architecture files, internal Mermaid sources, API keys, model prompts, private workspace paths, or unreleased product roadmaps here. Keep examples generic and keep real project diagrams in private notes or sanitized exports.
+
 基于 Tauri + oxdraw 的 Mermaid 可视化编辑器，支持拖拽编辑、实时预览、跨平台部署。
 
 ## 🚀 快速开始
